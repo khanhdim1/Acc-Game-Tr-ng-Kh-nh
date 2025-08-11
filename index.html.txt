@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shop Acc Game Trùng Khánh</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#">Shop Acc Game Trùng Khánh</a>
+      <nav class="nav">
+        <a href="#products">Sản phẩm</a>
+        <a href="#contact">Liên hệ</a>
+        <button id="btn-login" class="btn small">Đăng nhập</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>🔥 Acc game chất lượng — Giao ngay 🔥</h1>
+        <p>Uy tín, nhanh chóng, giá tốt. Hơn 500+ acc sẵn hàng với skin xịn, rank cao.</p>
+        <a href="#products" class="btn pulse">Xem sản phẩm</a>
+      </div>
+      <img src="https://i.imgur.com/FWpJahG.png" alt="game art" />
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="products" class="products">
+      <h2>🎮 Sản phẩm nổi bật</h2>
+      <div class="grid" id="product-grid"></div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>📩 Liên hệ với chúng tôi</h2>
+      <form id="contactForm">
+        <label>Họ tên
+          <input type="text" id="name" required />
+        </label>
+        <label>Email
+          <input type="email" id="email" required />
+        </label>
+        <label>Nội dung
+          <textarea id="message" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn">Gửi liên hệ</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Shop Acc Game Trùng Khánh</p>
+    </div>
+  </footer>
+
+  <!-- Chat bot -->
+  <div id="chatbot">
+    <div id="chat-header">💬 Chat với Shop</div>
+    <div id="chat-body"></div>
+    <div id="chat-input-container">
+      <input type="text" id="chat-input" placeholder="Nhập tin nhắn..." />
+      <button id="chat-send">Gửi</button>
+    </div>
+  </div>
+
+  <!-- Modal mua -->
+  <div id="buyModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">✕</button>
+      <h3 id="modal-title">Mua sản phẩm</h3>
+      <p id="modal-desc"></p>
+      <label>
+        Tên người mua
+        <input id="buyerName" placeholder="Tên của bạn" />
+      </label>
+      <button id="confirmBuy" class="btn">Xác nhận mua (demo)</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
